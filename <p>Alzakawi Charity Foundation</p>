@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Alzakawi Charity Foundation</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:green;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+button{
+padding:12px 20px;
+background:orange;
+border:none;
+font-size:16px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Alzakawi Charity Foundation</h1>
+<p>Helping Orphans and Families in Uganda</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Donate</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+<h2>Welcome</h2>
+<p>
+Alzakawi Charity Foundation helps poor families, orphans,
+and communities in need in Uganda.
+</p>
+
+<button>Donate Now</button>
+</section>
+
+<section>
+<h2>Our Mission</h2>
+<p>
+We provide food, water, and support for vulnerable children
+and families struggling with poverty.
+</p>
+</section>
+
+<section>
+<h2>Donate</h2>
+<p>Support our charity work.</p>
+<p><b>WhatsApp Donation:</b> +256702326990</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>Email: alzakawicharity@gmail.com</p>
+</section>
+
+<footer>
+<p>© 2026 Alzakawi Charity Foundation</p>
+</footer>
+
+</body>
+</html>
